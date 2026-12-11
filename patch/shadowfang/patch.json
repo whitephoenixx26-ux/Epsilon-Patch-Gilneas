@@ -1,0 +1,109 @@
+{
+  "version": "1",
+  "files": [
+    {
+      "file": "bm_shdwfang_outerwall_01.blp",
+      "id": 129745
+    },
+    {
+      "file": "bm_shdwfang_cobblestone_01.blp",
+      "id": 127748
+    },
+    {
+      "file": "bm_shdwfang_woodplanks_01.blp",
+      "id": 127757
+    },
+    {
+      "file": "bm_shdwfng_table_01.blp",
+      "id": 129098
+    },
+    {
+      "file": "bm_shdwfang_outerwall_04.blp",
+      "id": 129747
+    },
+    {
+      "file": "bm_shdwfang_wnd_ext_01.blp",
+      "id": 130109
+    },
+    {
+      "file": "bm_shdwfang_outerwall_03.blp",
+      "id": 129746
+    },
+    {
+      "file": "bm_shdwfang_outergate_01.blp",
+      "id": 129744
+    },
+    {
+      "file": "bm_shdwfang_largestones_01.blp",
+      "id": 129741
+    },
+    {
+      "file": "bm_shdwfang_stonewood_01.blp",
+      "id": 127756
+    },
+    {
+      "file": "rusty_chain01.blp",
+      "id": 129426
+    },
+    {
+      "file": "bm_shdwfang_int_wdfloor_01.blp",
+      "id": 127753
+    },
+    {
+      "file": "bm_shdwfang_int_stnflr01.blp",
+      "id": 127752
+    },
+    {
+      "file": "bm_shdwfang_wood_clng_01.blp",
+      "id": 127150
+    },
+    {
+      "file": "bm_shdwfng_railings.blp",
+      "id": 129097
+    },
+    {
+      "file": "bm_shdwfang_int_stonewall_02.blp",
+      "id": 129738
+    },
+    {
+      "file": "bm_shdwfang_int_stnwood_02.blp",
+      "id": 129736
+    },
+    {
+      "file": "bm_shdwfang_stblepllr_01.blp",
+      "id": 128321
+    },
+    {
+      "file": "bm_shdwfang_hallfloor_01.blp",
+      "id": 127751
+    },
+    {
+      "file": "bm_shdwfang_lordwin_01.blp",
+      "id": 130107
+    },
+    {
+      "file": "bm_shdwfang_plainwood_01.blp",
+      "id": 127755
+    },
+    {
+      "file": "bm_shdwfang_hallcarpet_01.blp",
+      "id": 127750
+    },
+    {
+      "file": "bm_shdwfang_int_rubble_01.blp",
+      "id": 129734
+    },
+    {
+      "file": "mm_duskwood_roof_02.blp",
+      "id": 128699
+    },
+    {
+      "file": "stormwindbarrel.blp",
+      "id": 127514
+    },
+    {
+      "file": "stormwindcrate01.blp",
+      "id": 127515
+    }
+  ]
+}
