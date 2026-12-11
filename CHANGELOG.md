@@ -4,6 +4,10 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+### Modifié
+
+- Zone sud (tuiles 26_35, 27_35, 27_36) : terrain aplani et retexturé, 58 doodads retirés.
+
 ### Corrigé
 
 - Gilneas City : terrain noir en jeu (« Goudrongue ») sur les tuiles 28_34, 28_35, 29_34 et 29_35. Le flag de réflexion cubemap était resté sur 137 calques de terre après un Swap.
