@@ -1,0 +1,23 @@
+# Genere par les scripts : se regenere
+dist/
+backups/
+
+# Archives et clients : ne jamais versionner
+*.mpq
+*.MPQ
+Data/
+
+# Sauvegardes et temporaires
+*.bak
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+*.key
+
+# Blender
+*.blend1
+*.blend2

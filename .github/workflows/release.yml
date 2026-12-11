@@ -1,0 +1,37 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      # lfs: true -> telecharge les vrais binaires (consomme le quota de bande passante LFS).
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Check tag matches VERSION
+        shell: pwsh
+        run: |
+          $v = ([System.IO.File]::ReadAllText('VERSION')).Trim()
+          if ("v$v" -ne $env:TAG) { throw "Le tag $($env:TAG) ne correspond pas a VERSION (v$v)." }
+
+      - name: Validate and package
+        shell: pwsh
+        run: ./scripts/package.ps1
+
+      - name: Create GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $assets = Get-ChildItem dist -File | Where-Object { $_.Name -ne 'release-notes.md' } | ForEach-Object { $_.FullName }
+          gh release create $env:TAG @assets --title $env:TAG --notes-file dist/release-notes.md
