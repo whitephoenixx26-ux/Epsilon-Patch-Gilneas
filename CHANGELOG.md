@@ -6,7 +6,7 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ### Modifié
 
-- Zone sud (tuiles 26_35, 27_35, 27_36) : terrain aplani et retexturé, 58 doodads retirés.
+- Zone sud (tuiles 26_35, 27_35, 27_36) : terrain aplani et retexturé, 79 doodads retirés.
 
 ### Corrigé
 
