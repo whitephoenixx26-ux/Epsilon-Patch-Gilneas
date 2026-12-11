@@ -1,0 +1,24 @@
+{
+    "ObjectPalettes": [
+        {
+            "Filepaths": [
+                "world/expansion02/doodads/generic/destructible/guardtower/guardtower_intact_fade.m2"
+            ],
+            "MapId": 725
+        },
+        {
+            "Filepaths": [
+                "world/expansion02/doodads/generic/destructible/guardtower/guardtower_intact_fade.m2"
+            ],
+            "MapId": 725
+        }
+    ],
+    "TexturePalettes": [
+        {
+            "Filepaths": [
+                "tileset/expansion03/gilneas/gn_dirtb.blp"
+            ],
+            "MapId": 725
+        }
+    ]
+}

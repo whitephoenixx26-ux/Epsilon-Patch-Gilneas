@@ -35,10 +35,13 @@ CHANGELOG.md            historique des versions
 .github/workflows/      validation et publication automatiques
 docs/journal.md         journal de bord et état du projet
 scripts/validate.ps1    contrôles de cohérence de patch/
+scripts/snapshot.ps1    copie prod -> patch/ et sources Noggit -> source/ (lecture seule sur prod et Noggit)
+scripts/fix-cubemap-flags.ps1  corrige la « Goudrongue » (flag cubemap resté sur un calque après Swap)
 scripts/package.ps1     construit le zip de livraison dans dist/
 scripts/deploy.ps1      déploiement vers Epsilon (lancé par Mehdi uniquement)
 scripts/rollback.ps1    annule le dernier déploiement (lancé par Mehdi uniquement)
 patch/                  version finale du patch (source de vérité)
+source/                 sources d'édition : projet Noggit 3.3.5, settings MapUpconverter, travail Shadowfang
 dist/                   zips générés (non versionnés)
 backups/                sauvegardes automatiques de deploy.ps1 (non versionnées)
 ```
@@ -57,12 +60,18 @@ backups/                sauvegardes automatiques de deploy.ps1 (non versionnées
 
 1. Édition de la carte dans Noggit (terrain, textures, eau, objets, éclairage).
 2. Création ou modification de modèles (M2 / WMO) dans Blender avec WBS si nécessaire.
-3. Conversion des ADT et assets vers le format Epsilon (mapupconverter, multiconverter, convertisseur BLP).
-4. Copie du résultat validé dans `patch/` (ici).
-5. Validation : `scripts/validate.ps1`.
-6. Déploiement vers Epsilon avec `scripts/deploy.ps1`, lancé par Mehdi.
-7. Test en jeu, itération.
-8. Livraison : `/release` (version, changelog, tag), puis publication GitHub.
+3. **Carte : MapUpconverter écrit directement dans la production à chaque sauvegarde Noggit** (`convertOnSave`, choix assumé de Mehdi pour tester en direct). Assets hors carte : multiconverter, convertisseur BLP, puis `scripts/deploy.ps1` (lancé par Mehdi).
+4. Test en jeu, itération.
+5. Versionnement : `scripts/snapshot.ps1` (prod -> `patch/`, Noggit -> `source/`), `scripts/validate.ps1`, puis commit.
+6. Livraison : `/release` (version, changelog, tag), puis publication GitHub.
+
+## Direction artistique
+
+**Gilnéas intacte** (zone de départ worgen de Cataclysm, avant l'invasion). La carte de base (Gilneas2 retail) est l'état post-invasion : les éléments réprouvés, le navire elfe et les ruines sont à retirer ou remplacer.
+
+## Pièges connus
+
+- **Goudrongue** (terrain noir en jeu, normal dans Noggit) : un Swap depuis une texture `tileset/terrain cube maps/tcb_*` laisse le flag 0x400 (réflexion cubemap) sur le calque. Correction : `scripts/fix-cubemap-flags.ps1` (Noggit fermé), puis re-sauvegarde dans Noggit.
 
 ## Versioning et livraison
 

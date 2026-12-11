@@ -1,0 +1,20 @@
+{
+  "inputDir": "E:\\noggit\\RelWithDebInfo\\projects\\gilneas2",
+  "outputDir": "E:\\Epsilon927\\Epsilon\\_retail_\\Patches\\gilneas2",
+  "mapName": "Gilneas2",
+  "epsilonDir": "E:\\Epsilon927\\Epsilon",
+  "epsilonPatchName": "gilneas2",
+  "arctiumDir": "",
+  "arctiumPatchName": "",
+  "generateWDTWDL": false,
+  "rootWDTFileDataID": 0,
+  "exportTarget": "Epsilon",
+  "convertOnSave": true,
+  "clientRefresh": true,
+  "casRefresh": true,
+  "mapID": -1,
+  "targetVersion": 927,
+  "lightBaseIntensity": 1.25,
+  "lightBaseAttenuationEnd": 7.5,
+  "useAdvancedLightConfig": false
+}
