@@ -66,7 +66,7 @@ created: 2026-12-11
 > [!warning] MapUpconverter écrit directement en production (choix assumé)
 > `outputDir` = `E:\Epsilon927\Epsilon\_retail_\Patches\gilneas2`, avec `convertOnSave` : chaque sauvegarde Noggit est visible en jeu tout de suite. Contrepartie : pas de sauvegarde automatique de la production. Parade : lancer `scripts/snapshot.ps1` puis committer régulièrement (au moins en fin de session).
 
-> [!warning] Goudrongue : terrain noir en jeu, normal dans Noggit (résolu en diagnostic, correctif prêt)
+> [!warning] Goudrongue : terrain noir en jeu, normal dans Noggit (corrigé le 12/12, commit `15ebc92`)
 > Le Swap de `tcb_sicklysky` vers `gn_dirtb` a gardé le flag `0x400` (réflexion cubemap) sur 137 calques : `28_34` (20), `28_35` (18), `29_34` (44), `29_35` (55). Noggit l'ignore, le client moderne non. Correctif : `scripts/fix-cubemap-flags.ps1 -Apply` (Noggit fermé), puis re-sauvegarde des 4 tuiles dans Noggit. Il reste du `tcb_sicklysky` en `27_35` et `29_33` : ne pas faire de Swap dessus, ou relancer le script après.
 
 1. **Retextures à portée globale.** Le remplacement se fait par FileDataID (l'identifiant de fichier du client), donc il touche tout le jeu :
@@ -95,3 +95,12 @@ created: 2026-12-11
 - Versioning : `scripts/snapshot.ps1` copie la production vers `patch/` et les sources Noggit vers `source/` ; `.dbc`, `.db2` et `.zip` ajoutés à Git LFS.
 - Goudrongue diagnostiquée (flag cubemap 0x400 resté après Swap) ; correctif `scripts/fix-cubemap-flags.ps1`.
 - Prochaine étape : fermer Noggit, `fix-cubemap-flags.ps1 -Apply`, re-sauvegarder `28_34`, `28_35`, `29_34` et `29_35`, vérifier en jeu, puis `snapshot.ps1` et commit.
+
+### 2026-12-12 - Goudrongue corrigée, zone sud
+
+- Goudrongue corrigée et vérifiée en jeu (commit `15ebc92`). Le script ne trouve plus aucun calque à corriger.
+- Zone sud (`26_35`, `27_35`, `27_36`) : terrain aplani et retexturé, 58 doodads retirés (commit `b279c0f`).
+- Première utilisation de la routine `snapshot.ps1`, `validate.ps1`, puis commits par sujet.
+- À vérifier : le relief vu de loin au-dessus de la zone aplanie. Le WDL retail n'est pas régénéré (`generateWDTWDL: false`).
+- Il reste du `tcb_sicklysky` en `27_35` (2 calques) et en `29_33` (7 calques).
+- Prochaine étape : poursuivre la zone sud ; retirer les éléments post-invasion selon la direction artistique « Gilnéas intacte ».
