@@ -80,7 +80,7 @@ backups/                sauvegardes automatiques de deploy.ps1 (non versionnées
 - **CHANGELOG.md** : toute modification notable est notée sous `## [Unreleased]`, puis déplacée sous le numéro de version à la livraison.
 - **Tags** `vX.Y.Z` = livraisons. Un tag poussé sur GitHub déclenche le workflow de publication (validation, zip, Release).
 - **Binaires** (ADT, BLP, M2, WMO, etc.) via Git LFS. `.gitattributes` doit être committé avant tout ajout de binaire.
-- **Règle** : commits locaux autorisés quand je le demande ou via `/release`. **Jamais de `git push`, de push de tag, de `deploy.ps1` ni de `rollback.ps1` sans que je le demande explicitement.**
+- **Règle** : commits locaux autorisés quand je le demande ou via `/release`. **`git push` de `main` autorisé automatiquement après chaque passage de la pipeline** (snapshot, validation, commit), accord donné le 2026-12-12. **Jamais de push de tag** (c'est une livraison aux joueurs), **ni de `deploy.ps1` ou `rollback.ps1`, sans que je le demande explicitement.**
 
 ## Règles de fonctionnement
 
