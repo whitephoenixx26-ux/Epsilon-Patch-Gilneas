@@ -4,15 +4,21 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-12
+
 ### Modifié
 
-- Zone sud (tuiles 26_35, 27_35, 27_36) : terrain aplani et retexturé, 79 doodads retirés.
-- Zone sud et côte (26_32 à 27_35) : peinture du terrain retouchée ; en 26_35, ajout d'une charrette et d'un tonneau brisé worgen ; en 27_35, 4 passerelles worgen ajoutées et 13 doodads retirés.
-- Secteur sud-est (30_36, 30_37, 31_35) : peinture du terrain retouchée.
+- **Sud de Gilnéas** : terrain aplani et sols repeints ; la végétation et le bric-à-brac en trop ont été nettoyés.
+- **Côte sud** : nouvelles passerelles en bois, une charrette et un tonneau brisé dans le style worgen ; sols retouchés.
+- **Sud-est de Gilnéas** : sols retouchés.
 
 ### Corrigé
 
-- Gilneas City : terrain noir en jeu (« Goudrongue ») sur les tuiles 28_34, 28_35, 29_34 et 29_35. Le flag de réflexion cubemap était resté sur 137 calques de terre après un Swap.
+- **Gilneas City** : certaines zones de terre apparaissaient entièrement noires en jeu. Elles s'affichent désormais correctement.
+
+### À savoir
+
+- Le patch modifie aussi l'apparence de certaines textures partout dans le jeu : tonneaux et caisses de Stormwind, toits de type Duskwood, et murs et sols de Shadowfang Keep.
 
 ## [0.1.0] - 2026-12-11
 
