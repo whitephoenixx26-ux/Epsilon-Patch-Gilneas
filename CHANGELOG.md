@@ -7,6 +7,8 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 ### Modifié
 
 - Zone sud (tuiles 26_35, 27_35, 27_36) : terrain aplani et retexturé, 79 doodads retirés.
+- Zone sud et côte (26_32 à 27_35) : peinture du terrain retouchée ; en 26_35, ajout d'une charrette et d'un tonneau brisé worgen ; en 27_35, 4 passerelles worgen ajoutées et 13 doodads retirés.
+- Secteur sud-est (30_36, 30_37, 31_35) : peinture du terrain retouchée.
 
 ### Corrigé
 
