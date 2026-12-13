@@ -4,6 +4,10 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+### Modifié
+
+- **Havre-du-Soir** (village gilnéen) : préparation du terrain, relief et sols (tuiles 25_33, 27_35, 27_36).
+
 ## [0.2.0] - 2026-12-12
 
 ### Modifié
