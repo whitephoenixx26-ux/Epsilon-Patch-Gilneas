@@ -4,9 +4,11 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
-### Modifié
+## [0.3.0] - 2026-12-13
 
-- **Havre-du-Soir** (village gilnéen) : préparation du terrain, relief et sols (tuiles 25_33, 27_35, 27_36).
+### Nouveau
+
+- **Havre-du-Soir** (village gilnéen) : début des travaux. Le relief et les sols du village sont en place ; les bâtiments et le décor viendront dans une prochaine version.
 
 ## [0.2.0] - 2026-12-12
 
