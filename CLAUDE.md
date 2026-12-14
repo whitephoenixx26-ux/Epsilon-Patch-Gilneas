@@ -72,6 +72,8 @@ backups/                sauvegardes automatiques de deploy.ps1 (non versionnées
 ## Pièges connus
 
 - **Goudrongue** (terrain noir en jeu, normal dans Noggit) : un Swap depuis une texture `tileset/terrain cube maps/tcb_*` laisse le flag 0x400 (réflexion cubemap) sur le calque. Correction : `scripts/fix-cubemap-flags.ps1` (Noggit fermé), puis re-sauvegarde dans Noggit.
+- **Sodague** (ground effects étrangers en jeu, par exemple des canettes, invisibles dans Noggit) : MapUpconverter remplace l'effectId de chaque calque par un ID tiré de `meta\GroundEffectIDsByTextureFileID.json`, table prévue pour des cartes 3.3.5. Nos ADT ont déjà les IDs retail. Correction : `scripts/build-groundeffect-map.ps1` génère `source/mapupconverter/GroundEffectIDsByTextureFileID.json`, à installer dans `MapUpconverter\meta`, puis reconversion complète. À relancer si on peint une texture qui n'était pas encore utilisée sur la carte.
+- **Rafraîchissement en jeu bloqué** après un crash : un `Wow.exe` sans fenêtre reste actif et garde le port d'Arbiter (38415). Le tuer dans le Gestionnaire des tâches.
 
 ## Versioning et livraison
 
