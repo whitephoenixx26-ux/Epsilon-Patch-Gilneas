@@ -4,6 +4,10 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+### Modifié
+
+- **Havre-du-Soir et côte sud** : relief et sols retouchés, pavés ajoutés (tuiles 26_36 à 28_34).
+
 ## [0.3.0] - 2026-12-13
 
 ### Nouveau
