@@ -4,9 +4,15 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-15
+
 ### Modifié
 
-- **Havre-du-Soir et côte sud** : relief et sols retouchés, pavés ajoutés (tuiles 26_36 à 28_34).
+- **Havre-du-Soir et côte sud** : relief et sols retouchés, chemins pavés.
+
+### Corrigé
+
+- **Havre-du-Soir et côte sud** : des canettes et des débris qui n'avaient rien à faire à Gilnéas jonchaient le sol. Ils ont disparu.
 
 ## [0.3.0] - 2026-12-13
 
