@@ -4,6 +4,14 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+### Nouveau
+
+- **Phare en ruine** (près du donjon d'Ombrecroc) : le phare se dresse sur son piton rocheux, et un sentier taillé dans la falaise permet d'y monter à pied.
+
+### Modifié
+
+- **Abords du phare** : l'ancienne corniche sur la face sud a disparu au profit d'une pente rocheuse naturelle ; relief et sols retouchés autour du sentier.
+
 ## [0.3.1] - 2026-12-15
 
 ### Modifié
