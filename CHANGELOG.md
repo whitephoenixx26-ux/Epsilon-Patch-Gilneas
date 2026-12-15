@@ -4,6 +4,8 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-15
+
 ### Nouveau
 
 - **Phare en ruine** (près du donjon d'Ombrecroc) : le phare se dresse sur son piton rocheux, et un sentier taillé dans la falaise permet d'y monter à pied.
