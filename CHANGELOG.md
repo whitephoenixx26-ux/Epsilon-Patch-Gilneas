@@ -4,6 +4,16 @@ Format inspiré de Keep a Changelog. Versions au format MAJOR.MINOR.PATCH.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-18
+
+### Nouveau
+
+- **Passerelle** : une passerelle en bois a été posée au sud du phare en ruine.
+
+### Modifié
+
+- **Abords du phare** : relief, sols et végétation retouchés.
+
 ## [0.4.0] - 2026-12-15
 
 ### Nouveau
